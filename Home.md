@@ -1,6 +1,6 @@
 # Welcome to the pyBumpHunter wiki!
 
-**Note:** 
+**Note:**  
 This wiki is still under construction.  
 I will do my best to finish it ASAP.
 
