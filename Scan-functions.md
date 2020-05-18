@@ -89,14 +89,14 @@ The `BumpHunter` function also use the following parameter arguments that can be
     Define the bins of the histograms. Can be ether a positive integer of a array-like of floats.  
     If integer (`N`), N bins of equal width will be considered.  
     If array-like of float (`a`), a number of bins equal to `len(a)-1` with the values of `a` as edges will be considered.  
-    **Note : ** If `is_hist` is True, then `Bins` is expected to be an array.  
+    **Note:** If `is_hist` is True, then `Bins` is expected to be an array.  
     Overwrite the `pyBumpHunter.bins` global variable.  
     Default to `60`.
 
 * `Weights`  
     Event weights for the background distribution. Can be either `None` or a array-like of floats.  
     If `None`,  no event weights will be considered (same as a array full of `1.0`).  
-    **Note : ** If `is_hist` is True, then `Weights` is expected to be a global normalization factor to be applied to the whole histogram.  
+    **Note:** If `is_hist` is True, then `Weights` is expected to be a global normalization factor to be applied to the whole histogram.  
     Overwrite the `pyBumpHunter.weights` global variable.  
     Default to `None`.
 
@@ -169,7 +169,7 @@ In addition of all the parameter arguments used in the `BumpHunter` function, th
     Specify how the signal strength should vary during the injection. Can be either `'lin'` or `'log'`.  
     If `'lin'`, the signal strength increase linearly starting at `str_min` with a step `str_step` (fine scan).  
     If `'log'`, the signal strength increase according to a logarithmic scale starting at `10**str_min` (wide scane).  
-    **Note : ** If `'log'`, the `str_step` parameter is ignored.  
+    **Note:** If `'log'`, the `str_step` parameter is ignored.  
     Overwrite the `pyBumpHunter.str_min` global variable.  
     Default to `'lin'`.
 
