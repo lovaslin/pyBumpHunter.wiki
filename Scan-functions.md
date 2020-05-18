@@ -127,7 +127,7 @@ The results produced by the `BumpHunter` function are stored in the following gl
 
 * `pyBumpHunter.min_width_ar`
 
-See the global results variables section for a detailed description.
+See the [global results variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Results-variables) for a detailed description.
 
 
 ## `SignalInject`
@@ -190,7 +190,7 @@ In addition of the global result variables used by the `BumpHunter` function, th
 
 * `pyBumpHunter.sigma_ar`
 
-See the global results variables section for a detailed description.
+See the [global results variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Results-variables) for a detailed description.
 
 The global result variables `SignalInject` share with the `BumpHunter` function are filled with the results obtained during the last injection iteration (when the required sigma limit is reached).
 
