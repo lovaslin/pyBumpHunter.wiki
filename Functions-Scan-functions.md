@@ -117,10 +117,17 @@ The `BumpHunter` function also use the following parameter arguments that can be
 The results produced by the `BumpHunter` function are stored in the following global results variables:
 * `pyBumpHunter.global_Pval`
 
-* `pyBumpHunter.res_ar`
+* `pyBumpHunter.significance`
 
 * `pyBumpHunter.res_ar`
 
+* `pyBumpHunter.min_Pval_ar`
+
+* `pyBumpHunter.min_loc_ar`
+
+* `pyBumpHunter.min_width_ar`
+
+See the global results variables section for a detailed description.
 
 
 ## `SignalInject`
@@ -143,6 +150,47 @@ The `SignalInject` function takes two distributions as input:
     The "expected" background used as a reference to be compared with data.
 
 In addition of all the parameter arguments used in the `BumpHunter` function, the `SignalInject` function uses the following:
-* 
+* `Sigma_limit`  
+    The minimum significance required after injection.  
+    Overwrite the `pyBumpHunter.sigma_limit` global variable.  
+    Default to `5`.
+
+* `Str_min`  
+    The minimum signal strength to inject in background (first iteration).  
+    Overwrite the `pyBumpHunter.str_min` global variable.  
+    Default to `0.5`.
+
+* `Str_step`  
+    Step by which the signal strength is increased at each iteration.  
+    Overwrite the `pyBumpHunter.str_step` global variable.  
+    Default to `0.25`.
+
+* `Str_scale`  
+    Specify how the signal strength should vary during the injection. Can be either `'lin'` or `'log'`.  
+    If `'lin'`, the signal strength increase linearly starting at `str_min` with a step `str_step` (fine scan).  
+    If `'log'`, the signal strength increase according to a logarithmic scale starting at `10**str_min` (wide scane).  
+    **Note : ** If `'log'`, the `str_step` parameter is ignored.  
+    Overwrite the `pyBumpHunter.str_min` global variable.  
+    Default to `'lin'`.
+
+* `Signal_exp`  
+    Expected number of signal events used to compute the signal strength.  
+    If `None`, the expected number of signal events is derived from the `sig` distribution.  
+    Overwrite the `pyBumpHunter.signal_exp` global variable.  
+    Default to `None`.
 
 ### Results
+
+In addition of the global result variables used by the `BumpHunter` function, the `SignalInject` function store its results in the following global variables:
+* `pyBumpHunter.signal_ratio`
+
+* `pyBumpHunter.signal_min`
+
+* `pyBumpHunter.data_inject`
+
+* `pyBumpHunter.sigma_ar`
+
+See the global results variables section for a detailed description.
+
+The global result variables `SignalInject` share with the `BumpHunter` function are filled with the results obtained during the last injection iteration (when the required sigma limit is reached).
+
