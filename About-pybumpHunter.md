@@ -9,13 +9,13 @@ The BumpHunter algorithm can also perform signal injection tests where more and 
 ## Available features
 
 So far, pyBumpHunter can only scan a 1D data distribution to look for a excess with respect to background.  
-More about the Bump hunting feature.
+[More about the Bump hunting feature](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions).
 
 pyBumpHunter can also perform the signal injection test by sapling from a given signal distribution.  
-More about the signal injection feature
+[More about the signal injection feature](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions).
 
 pyBumpHunter can also produce results similar to the one obtained with the (internal) C++ version of BumpHunter developped by the [ATLAS collaboration](https://atlas.cern/).  
-More about plot/print features.
+[More about plot/print features](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-functions).
 
 ## TODO list
 
