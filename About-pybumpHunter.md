@@ -17,6 +17,14 @@ pyBumpHunter can also perform the signal injection test by sapling from a given 
 pyBumpHunter can also produce results similar to the one obtained with the (internal) C++ version of BumpHunter developped by the [ATLAS collaboration](https://atlas.cern/).  
 [More about plot/print features](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-functions).
 
+## Dependencies
+
+pyBumpHunter use only well known and easily accessible python libraries.  
+Here is a little list of them:
+* Numpy (for the speed)
+* Scipy (for the stat)
+* matplotlib (for the plots)
+
 ## TODO list
 
 To be added in near future:
