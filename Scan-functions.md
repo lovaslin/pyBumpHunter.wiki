@@ -168,7 +168,7 @@ In addition of all the parameter arguments used in the `BumpHunter` function, th
 * `Str_scale`  
     Specify how the signal strength should vary during the injection. Can be either `'lin'` or `'log'`.  
     If `'lin'`, the signal strength increase linearly starting at `str_min` with a step `str_step` (fine scan).  
-    If `'log'`, the signal strength increase according to a logarithmic scale starting at `10**str_min` (wide scane).  
+    If `'log'`, the signal strength increase according to a logarithmic scale starting at `10**str_min` (wide scan).  
     **Note:** If `'log'`, the `str_step` parameter is ignored.  
     Overwrite the `pyBumpHunter.str_min` global variable.  
     Default to `'lin'`.
