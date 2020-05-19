@@ -27,7 +27,7 @@ The displayed p-value and significance correspond to the global values calculate
 
 #### Arguments
 
-`data`  
+* `data`  
     The data distribution.  
     It must be the same that the one used when calling the last scan function.
 
