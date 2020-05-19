@@ -1,4 +1,4 @@
-# About pybumpHunter
+## **pyBumpHunter** : What is this thing ?
 
 This is a python version of the BumpHunter algorithm, see [arXiv:1101.0390, G. Choudalakis](https://arxiv.org/abs/1101.0390), designed to find localized excess (or deficit) of events in a 1D distribution.
 
