@@ -1,10 +1,6 @@
 # Welcome to the pyBumpHunter wiki!
 
-**Note:**  
-This wiki is still under construction.  
-I will do my best to finish it ASAP.
-
-### Summary
+### Table of contents
 * [About pyBumpHunter](https://github.com/lovaslin/pyBumpHunter/wiki/About-pybumpHunter)
 * [Functions](https://github.com/lovaslin/pyBumpHunter/wiki/Functions)
     * [Scan functions](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions)
