@@ -27,6 +27,7 @@ See the note in the [scan functions section](https://github.com/lovaslin/pyBumpH
 ### `mode`  
 Specify if the algorithm should look for an excess or a deficit with respect to the reference background.  
 It is a string which takes either `'excess'` or `'deficit'` as value.  
+**Note:** Currently, this parameter is ignored for signal injection.  
 Default to `'excess'`.
 
 ### `width_min`  
