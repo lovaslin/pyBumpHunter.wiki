@@ -24,6 +24,11 @@ See the note in the [scan functions section](https://github.com/lovaslin/pyBumpH
 
 ## Scan parameters
 
+### `mode`  
+Specify if the algorithm should look for an excess or a deficit with respect to the reference background.  
+It is a string which takes either `'excess'` or `'deficit'` as value.  
+Default to `'excess'`.
+
 ### `width_min`  
 Specify the minimum allowed width of the scan window in number of bins.  
 Default to `1`.
