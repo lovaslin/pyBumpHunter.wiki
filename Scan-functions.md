@@ -56,6 +56,12 @@ The `BumpHunter` function also use the following parameter arguments that can be
     Overwrite the `pyBumpHunter.rang` global variable.  
     Default to `None`.
 
+* `Mode`  
+    Specify if the algorithm must look for a excess or a deficit in the data.  
+    It can be either `'excess'` or `'deficit'`.
+    Overwrite the `pyBumpHunter.mode` global variable.
+    Default to `'excess'`.
+
 * `Width_min`  
     Minimal width of the scan window in number of bins.  
     Overwrite the `pyBumpHunter.width_min` global variable.  
