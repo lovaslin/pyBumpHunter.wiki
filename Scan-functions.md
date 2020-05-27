@@ -1,5 +1,5 @@
 Currently, there are two scan functions available:
-* One to perform a simple 1D excess hunt
+* One to perform a simple 1D bump hunt (either excess and deficit)
 * One to perform a signal injection test
 
 ## Common features
@@ -17,7 +17,21 @@ If the distributions are already in histogram form, you must specify it (`is_his
 
 If the `is_hist` argument is not specified, all scan function will by default assume that the distributions are **not** in histogram form.
 
+### The `Mode`  argument
+
+Specify if the algorithm must look for a excess or a deficit in the data.  
+It can be either `'excess'` or `'deficit'`.
+
+This argument is a parameter that overwrite the `pyBumpHunter.mode` global variable when required (see the `keepparam` argument bellow).
+
+By default, pyBumpHunter look for an excess.
+
 ### The `keepparam` argument
+* `Mode`  
+    Specify if the algorithm must look for a excess or a deficit in the data.  
+    It can be either `'excess'` or `'deficit'`.
+    Overwrite the `pyBumpHunter.mode` global variable.
+    Default to `'excess'`.
 
 There are many parameters that control the the behavior of pyBumpHunter scan functions.  
 These parameters can be set in 2 way:
@@ -55,12 +69,6 @@ The `BumpHunter` function also use the following parameter arguments that can be
     If `None`, the range is derived automatically from the data distribution.  
     Overwrite the `pyBumpHunter.rang` global variable.  
     Default to `None`.
-
-* `Mode`  
-    Specify if the algorithm must look for a excess or a deficit in the data.  
-    It can be either `'excess'` or `'deficit'`.
-    Overwrite the `pyBumpHunter.mode` global variable.
-    Default to `'excess'`.
 
 * `Width_min`  
     Minimal width of the scan window in number of bins.  
@@ -184,6 +192,11 @@ In addition of all the parameter arguments used in the `BumpHunter` function, th
     If `None`, the expected number of signal events is derived from the `sig` distribution.  
     Overwrite the `pyBumpHunter.signal_exp` global variable.  
     Default to `None`.
+
+* `Flip_sig`  
+    Boolean specifying if the signal should be flipped when running in deficit mode.  
+    Overwrite the `pyBumpHunter.flip_sig` global variable.  
+    Ignored in excess mode. Default to True.
 
 ### Results
 
