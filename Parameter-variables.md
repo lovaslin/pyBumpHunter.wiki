@@ -27,7 +27,6 @@ See the note in the [scan functions section](https://github.com/lovaslin/pyBumpH
 ### `mode`  
 Specify if the algorithm should look for an excess or a deficit with respect to the reference background.  
 It is a string which takes either `'excess'` or `'deficit'` as value.  
-**Note:** Currently, this parameter is ignored for signal injection.  
 Default to `'excess'`.
 
 ### `width_min`  
@@ -86,3 +85,9 @@ Default to `5`.
 Expected number of signal events used to compute the signal strength.  
 If `None`, the expected number of signal event is derived from the signal distribution.  
 Default to `None`.
+
+### `flip_sig`  
+Boolean specifying if the signal histogram should be flipped when running a signal injection in deficit mode.  
+If the signal distribution is given as a histogram with negative bin yields, then it must be set to `False`.  
+Otherwise, it must be set to `True`.  
+Default to `True`.
