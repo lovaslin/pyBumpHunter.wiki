@@ -1,4 +1,4 @@
-Here is the list of all the global parameter variables available in pyBumpHunter.
+Here is the list of all the inner parameter variables available in the BumpHunter class.
 
 ## Histogram parameters
 
