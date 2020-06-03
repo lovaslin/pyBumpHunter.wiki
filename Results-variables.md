@@ -1,5 +1,5 @@
-Here is a list of all the global results variables available in pyBumpHunter.  
-In order to fully understand how they work, please refer to the [global parameter variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Parameter-variables).
+Here is a list of all the inner results variables available in the BumpHunter class.  
+In order to fully understand how they work, please refer to the [Inner parameter variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Parameter-variables).
 
 ## Scan results
 
@@ -7,8 +7,8 @@ These variables are used to store the results of the last scan performed.
 For the signal injection, the stored results correspond to the last injection, when the required significance is reached.
 
 **Note:**  
-Depending on the scan function you use, the global result variables might be defined differently.
-[More about scan functions](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions).
+Depending on the scan method you use, the inner result variables might be defined differently.
+[More about scan methods](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-methods).
 
 ### `global_Pval`  
 The global p-value calculated from the BumpHunter test statistic distribution.
@@ -49,11 +49,11 @@ To summarize, the value `res_ar[n][i][j]` correspond to the local p-value obtain
 This complicated variable can be used for example to make a tomography plot.
 
 **Note:**  
-Currently, the `res_ar` variable is only relevant when calling the `BumpHunter` function.
+Currently, the `res_ar` variable is only relevant when calling the `BumpScan` method.
 
 ## Injection results
 
-These variables store the results specific to the signal injection performed by the function `SignalInject`.
+These variables store the results specific to the signal injection performed by the method `SignalInject`.
 
 ### `signal_min`  
 This is the minimum number of signal events that needs to be injected in order to reach the required significance.  
@@ -66,7 +66,7 @@ This correspond to `signal_min / signal_exp`.
 ### `data_inject`  
 This is the data obtained after injecting signal in the background with a signal strength of `signal_ratio`.  
 This variables only give the event yield for each bin of the distribution, as you would obtain when calling the `numpy.histogram` function.  
-In other words, the obtains distribution is given in histogram form (already binned).
+In other words, the obtained distribution is given in histogram form (already binned).
 
 ### `sigma_ar`
 This is a numpy array containing the significance reached for every tested value of signal strength.
