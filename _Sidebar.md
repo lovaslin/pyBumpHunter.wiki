@@ -1,9 +1,10 @@
 [**home**](https://github.com/lovaslin/pyBumpHunter/wiki)
 
-[**Functions**](https://github.com/lovaslin/pyBumpHunter/wiki/Functions)
-* [**Scan functions**](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions)  
-* [**Plot/print functions**](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-functions)
+[**Methods**](https://github.com/lovaslin/pyBumpHunter/wiki/Methods)
+* [**Scan methods**](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-methods)  
+* [**Plot/print methods**](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-methods)
+* [**Variables management methods**](https://github.com/lovaslin/pyBumpHunter/wiki/Variables-management-methods)
 
-[**Global variables**](https://github.com/lovaslin/pyBumpHunter/wiki/Global-variables)
+[**Inner variables**](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables)
 * [**Parameter variables**](https://github.com/lovaslin/pyBumpHunter/wiki/Parameter-variables)  
 * [**Result variables**](https://github.com/lovaslin/pyBumpHunter/wiki/Results-variables)
