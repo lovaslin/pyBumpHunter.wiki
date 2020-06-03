@@ -1,12 +1,15 @@
-There are two kind of functions in pyBumpHunter:
-* [Scan functions](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions)  
+There are three kind of methods in pyBumpHunter:
+* [Scan methods](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions)  
     Apply the BumpHunter algorithm to data according to a specific set of parameters.
 
-* [Plot/print functions](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-functions)  
-    Use the results of the scan function to produce pretty plots and print results in a clear and concise way.
+* [Plot/print methods](https://github.com/lovaslin/pyBumpHunter/wiki/Plot-print-functions)  
+    Use the results of the scan methods to produce pretty plots and print results in a clear and concise way.
 
-All these functions use pyBumpHunter global variables to store the parameters and store/access results.  
-[More about global variables](https://github.com/lovaslin/pyBumpHunter/wiki/Global-variables).
+* [Variables management methods]()  
+    Help to manage all the parameter and result inner variables of the BumpHunter class.
+
+All these functions use the inner variables of the BumpHunter class to store the parameters and store/access results.  
+[More about inner variables](https://github.com/lovaslin/pyBumpHunter/wiki/Global-variables).
 
 ## About multithreading
 
@@ -18,4 +21,4 @@ This feature can be enabled using the "Nworker" parameter.
 
 This is a transparent features that doesn't require any fancy third party tools/library.
 
-Just make sure you have enough ressources available on your machine.
+Just make sure you have enough resources available on your machine.
