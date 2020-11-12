@@ -16,6 +16,10 @@ The global p-value calculated from the BumpHunter test statistic distribution.
 ### `significance`
 The significance corresponding the obtained global p-value.
 
+### `signal_eval`
+The number of signal events in the bump as evaluated from event count.  
+In the case of a deficit (negative bump), this evaluated event count is also negative.
+
 ### `min_Pval_ar`
 This is a numpy array containing all the minimum local p-values obtained for the data and pseudo-data.  
 For a simple scan performed with the `BumpHunter` function, the first index correspond to the data, and all others to the pseudo-experiments.  
