@@ -49,7 +49,9 @@ The results produced by the `BumpScan` method are stored in the following inner 
 
 * `BumpHunter.min_width_ar`
 
-See the [Inner result variables section]() for a detailed description.
+* `BumpHunter.signal_eval`
+
+See the [Inner result variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables) for a detailed description.
 
 
 ## `SignalInject`
@@ -82,7 +84,7 @@ In addition of the inner result variables used by the `BumpScan` method, the `Si
 
 * `BumpHunter.sigma_ar`
 
-See the [inner result variables section]() for a detailed description.
+See the [inner result variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables) for a detailed description.
 
 The inner result variables `SignalInject` share with the `BumpScan` method are filled with the results obtained during the last injection iteration (when the required sigma limit is reached).
 
