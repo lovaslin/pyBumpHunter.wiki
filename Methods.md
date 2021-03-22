@@ -1,4 +1,4 @@
-There are three kind of methods in pyBumpHunter:
+There are three kind of methods in pyBumpHunter classes:
 * [Scan methods](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions)  
     Apply the BumpHunter algorithm to data according to a specific set of parameters.
 
@@ -8,8 +8,11 @@ There are three kind of methods in pyBumpHunter:
 * [Variables management methods]()  
     Help to manage all the parameter and result inner variables of the BumpHunter class.
 
-All these functions use the inner variables of the BumpHunter class to store the parameters and store/access results.  
+All these functions use the inner variables of the `BumpHunter` and `BumpHunter2D` classes to store the parameters and store/access results.  
 [More about inner variables](https://github.com/lovaslin/pyBumpHunter/wiki/Global-variables).
+
+**NOTE :**
+The `BumpHunter2D` class is still under development/testing. All the scan and plot/print methods are not available yet.
 
 ## About multithreading
 
